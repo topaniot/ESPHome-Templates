@@ -28,13 +28,15 @@ api:
 
 ota:
   platform: esphome
-  password: ${password}
+  encryption:
 
 web_server:
   port: 80
+  ota: false
   auth:
     username: ${name}
     password: ${password}
+    type: digest
 
 button:
   # Restart Button
